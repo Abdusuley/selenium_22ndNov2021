@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Github Login Validation]">
+  <test thread-count="5" name="Github Login TestCase(failed)">
+    <classes>
+      <class name="module5.Dependencies">
+        <methods>
+          <include name="clickLogin"/>
+          <include name="logIn"/>
+          <include name="logOut"/>
+        </methods>
+      </class> <!-- module5.Dependencies -->
+    </classes>
+  </test> <!-- Github Login TestCase(failed) -->
+</suite> <!-- Failed suite [Github Login Validation] -->

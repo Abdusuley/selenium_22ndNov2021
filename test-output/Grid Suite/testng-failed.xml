@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Grid Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="Firefox Node(failed)">
+    <parameter name="device" value="Node2"/>
+    <classes>
+      <class name="module8.GRIDTest">
+        <methods>
+          <include name="OpenAUT"/>
+          <include name="tearDown"/>
+          <include name="Nodes" invocation-numbers="0"/>
+          <include name="Validate"/>
+        </methods>
+      </class> <!-- module8.GRIDTest -->
+    </classes>
+  </test> <!-- Firefox Node(failed) -->
+  <test thread-count="2" parallel="tests" name="Chrome Node(failed)">
+    <parameter name="device" value="Node1"/>
+    <classes>
+      <class name="module8.GRIDTest">
+        <methods>
+          <include name="OpenAUT"/>
+          <include name="tearDown"/>
+          <include name="Nodes" invocation-numbers="0"/>
+          <include name="Validate"/>
+        </methods>
+      </class> <!-- module8.GRIDTest -->
+    </classes>
+  </test> <!-- Chrome Node(failed) -->
+</suite> <!-- Failed suite [Grid Suite] -->

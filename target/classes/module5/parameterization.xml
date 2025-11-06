@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Parameterization GitHub Login">
+	<test name="Parameterization Valid Credentials1">
+		<parameter name="UserNameValue"	value="abhiseleniumdemo@gmail.com"></parameter>
+		<parameter name="PasswordValue" value="!Teach123"></parameter>
+		<classes>
+			<class name="module5.GitHubLogin_Parameterization"></class>
+		</classes>
+	</test>
+	<test name="Parameterization Valid Credentials2">
+		<parameter name="UserNameValue"	value="abhiseleniumdemo@gmail.com"></parameter>
+		<parameter name="PasswordValue" value="!Teach123"></parameter>
+		<classes>
+			<class name="module5.GitHubLogin_Parameterization"></class>
+		</classes>
+	</test>
+	<test name="Parameterization Valid Credentials3">
+		<parameter name="UserNameValue"	value="abhiseleniumdemo@gmail.com"></parameter>
+		<parameter name="PasswordValue" value="!Teach123"></parameter>
+		<classes>
+			<class name="module5.GitHubLogin_Parameterization"></class>
+		</classes>
+	</test>
+</suite>

@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Grouping Suite">
+	<test name="grouping example test1">
+		<groups>
+			<run>
+				<include name="HomePage"></include>
+			</run>
+		</groups>
+		<classes>
+			<class name="module5.Grouping"></class>
+		</classes>
+	</test>
+</suite>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="0" failed="2" skipped="4">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-06T12:57:42 GMT-08:00" name="GRID Testing" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="171">
+    <groups>
+    </groups>
+    <test started-at="2025-11-06T12:57:42 GMT-08:00" name="Test1" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="170">
+      <class name="module8.GRIDTest">
+        <test-method signature="Nodes(java.lang.String)[pri:0, instance:module8.GRIDTest@790da477]" started-at="2025-11-06T12:57:42 GMT-08:00" name="Nodes" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="0" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'device' is required by @Test on method Nodes but has not been marked @Optional or defined
+in C:\Users\USER\Documents\Automation\edureka_22ndNov2021\src\main\java\module8\ParallelExecution.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'device' is required by @Test on method Nodes but has not been marked @Optional or defined
+in C:\Users\USER\Documents\Automation\edureka_22ndNov2021\src\main\java\module8\ParallelExecution.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:264)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
+at org.testng.internal.Parameters.createParameters(Parameters.java:690)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:885)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Nodes -->
+        <test-method signature="OpenAUT()[pri:1, instance:module8.GRIDTest@790da477]" started-at="2025-11-06T12:57:42 GMT-08:00" name="OpenAUT" finished-at="2025-11-06T12:57:42 GMT-08:00" depends-on-methods="module8.GRIDTest.Nodes" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@790da477 depends on not successfully finished methods 
+[module8.GRIDTest.Nodes() on instance module8.GRIDTest@790da477]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@790da477 depends on not successfully finished methods 
+[module8.GRIDTest.Nodes() on instance module8.GRIDTest@790da477]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenAUT -->
+        <test-method signature="Validate()[pri:2, instance:module8.GRIDTest@790da477]" started-at="2025-11-06T12:57:42 GMT-08:00" name="Validate" finished-at="2025-11-06T12:57:42 GMT-08:00" depends-on-methods="module8.GRIDTest.OpenAUT" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method module8.GRIDTest.Validate() on instance module8.GRIDTest@790da477 depends on not successfully finished methods 
+[module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@790da477]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method module8.GRIDTest.Validate() on instance module8.GRIDTest@790da477 depends on not successfully finished methods 
+[module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@790da477]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Validate -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:module8.GRIDTest@790da477]" started-at="2025-11-06T12:57:42 GMT-08:00" name="tearDown" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- module8.GRIDTest -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-11-06T12:57:42 GMT-08:00" name="Test2" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="171">
+      <class name="module8.GRIDTest">
+        <test-method signature="Nodes(java.lang.String)[pri:0, instance:module8.GRIDTest@6cc4cdb9]" started-at="2025-11-06T12:57:42 GMT-08:00" name="Nodes" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="0" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'device' is required by @Test on method Nodes but has not been marked @Optional or defined
+in C:\Users\USER\Documents\Automation\edureka_22ndNov2021\src\main\java\module8\ParallelExecution.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'device' is required by @Test on method Nodes but has not been marked @Optional or defined
+in C:\Users\USER\Documents\Automation\edureka_22ndNov2021\src\main\java\module8\ParallelExecution.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:264)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
+at org.testng.internal.Parameters.createParameters(Parameters.java:690)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:885)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
+at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Nodes -->
+        <test-method signature="OpenAUT()[pri:1, instance:module8.GRIDTest@6cc4cdb9]" started-at="2025-11-06T12:57:42 GMT-08:00" name="OpenAUT" finished-at="2025-11-06T12:57:42 GMT-08:00" depends-on-methods="module8.GRIDTest.Nodes" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@6cc4cdb9 depends on not successfully finished methods 
+[module8.GRIDTest.Nodes() on instance module8.GRIDTest@6cc4cdb9]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@6cc4cdb9 depends on not successfully finished methods 
+[module8.GRIDTest.Nodes() on instance module8.GRIDTest@6cc4cdb9]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenAUT -->
+        <test-method signature="Validate()[pri:2, instance:module8.GRIDTest@6cc4cdb9]" started-at="2025-11-06T12:57:42 GMT-08:00" name="Validate" finished-at="2025-11-06T12:57:42 GMT-08:00" depends-on-methods="module8.GRIDTest.OpenAUT" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method module8.GRIDTest.Validate() on instance module8.GRIDTest@6cc4cdb9 depends on not successfully finished methods 
+[module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@6cc4cdb9]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method module8.GRIDTest.Validate() on instance module8.GRIDTest@6cc4cdb9 depends on not successfully finished methods 
+[module8.GRIDTest.OpenAUT() on instance module8.GRIDTest@6cc4cdb9]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1570)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Validate -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:module8.GRIDTest@6cc4cdb9]" started-at="2025-11-06T12:57:42 GMT-08:00" name="tearDown" finished-at="2025-11-06T12:57:42 GMT-08:00" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- module8.GRIDTest -->
+    </test> <!-- Test2 -->
+  </suite> <!-- GRID Testing -->
+</testng-results>
